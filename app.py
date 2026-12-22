@@ -7,6 +7,7 @@ app = Flask(__name__)
 def home():
     return jsonify({
         "message": "Welcome to the DevOps Demo Application!",
+        print(this is my app
         "status": "Running",
         "version": "1.0"
     })
